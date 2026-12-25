@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/unabandoned/grunt-zip/compare/grunt-zip-v1.1.1...grunt-zip-v1.1.2) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* convert path separators without a regular expression ([#25](https://github.com/unabandoned/grunt-zip/issues/25)) ([3f27eac](https://github.com/unabandoned/grunt-zip/commit/3f27eacf1b535ca7a18852294b62954b39f91bf3))
+
 ## [1.1.1](https://github.com/unabandoned/grunt-zip/compare/grunt-zip-v1.1.0...grunt-zip-v1.1.1) (2026-10-09)
 
 
